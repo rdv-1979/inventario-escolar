@@ -1,0 +1,9 @@
+body {
+    background-image: url("../sistema/imagenes/fondo.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+form h2, label {
+    font-weight: bolder;
+}
